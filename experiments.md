@@ -19,9 +19,9 @@ One row per file uploaded to Kaggle, oldest first. The details are in the matchi
 
 |#|Date|File|Model|What changed from the last one|Validation MAE|Kaggle MAE|
 |-|-|-|-|-|-|-|
-|1|(add date)|`sub\_01\_median\_by\_type.csv`|Median rent of each property type|First submission, no model yet|not measured|199.00|
-|2|(add date)|`sub\_02\_knn.csv`|KNN (k = 7, distance weights)|First machine learning model submitted, using all 103 columns|128.6|123.82|
-|3|(add date)|`sub\_03\_knn\_log.csv`|KNN (k = 7, distance weights) on log(rent)|Trained on log(rent) instead of rent|127.0|123.71|
+|1|10 Dec 2026|`sub\_01\_median\_by\_type.csv`|Median rent of each property type|First submission, no model yet|not measured|199.00|
+|2|19 Dec 2026|`sub\_02\_knn.csv`|KNN (k = 7, distance weights)|First machine learning model submitted, using all 103 columns|128.6|123.82|
+|3|19 Dec 2026|`sub\_03\_knn\_log.csv`|KNN (k = 7, distance weights) on log(rent)|Trained on log(rent) instead of rent|127.0|123.71|
 |4|25 Dec 2026|`sub\_04\_tree\_average.csv`|Average of Random Forest, XGBoost and CatBoost on log(rent)|Tree-based models, plus `area` and coordinates as new features|105.0|**101.10**|
 
 **Best so far:** submission 4, with a Kaggle MAE of **101.10**. That is about 98 BHD better than my first submission, and about 23 BHD better than KNN.
@@ -186,15 +186,6 @@ Validation MAE comes from my own 80/20 split of the training data. Kaggle MAE co
 * \[ ] New features, for example from `amenities` or the listing descriptions
 * \[x] `area` (204 values) and the coordinates
 
-## Template for new experiments
 
-### Experiment \_\_: (short name)
 
-* **Date:**
-* **Idea:** what I wanted to test, and why
-* **Settings:** features, preprocessing, model
-* **Train MAE:**
-* **Validation MAE:**
-* **Kaggle MAE:** (if submitted)
-* **What I learned:**
 
